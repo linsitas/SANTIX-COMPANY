@@ -1,0 +1,6 @@
+{
+  "name": "SANTIX COMPANY",
+  "description": "Plataforma de comercio electrónico premium exclusivamente para hombres. Alcanza tu nivel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#050505"/>
+  <rect x="24" y="24" width="464" height="464" rx="48" fill="none" stroke="#D4AF37" stroke-width="6" stroke-opacity="0.35"/>
+  <!-- Minimalist Crown Detail -->
+  <path d="M196 140 L220 108 L256 132 L292 108 L316 140 L306 154 L206 154 Z" fill="none" stroke="#D4AF37" stroke-width="10" stroke-linejoin="round"/>
+  <!-- Stylized Monogram S -->
+  <path d="M312 192 C312 172 288 164 256 164 C216 164 192 184 192 212 C192 244 224 254 260 264 C298 274 324 286 324 322 C324 358 294 378 252 378 C214 378 188 364 184 342" fill="none" stroke="#D4AF37" stroke-width="24" stroke-linecap="round"/>
+  <!-- Subtle horizontal laurel bar -->
+  <line x1="176" y1="414" x2="336" y2="414" stroke="#D4AF37" stroke-width="6" stroke-linecap="round" stroke-opacity="0.7"/>
+</svg>
